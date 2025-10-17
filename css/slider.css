@@ -1,0 +1,89 @@
+#slider{
+    position: relative;
+    margin: auto;
+    margin-top: 20px;
+    height: 500px;
+    border: 5px solid #000000;
+    overflow: hidden;
+}
+#wrapper{
+    width: 400%;
+    height: 100%;
+    transition: all 0.7s ease-in-out;
+}
+#wrapper .content{
+   float: left;
+   width: 25%;
+   height: 100%;
+   background-repeat: no-repeat;
+   position: relative;
+}
+#wrapper .content img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+#navlink
+{
+   text-align: center;
+   position: absolute;
+   top: 0;
+   right: 50%;
+   transform: translate(50%,0);
+}
+#navlink ul{
+    margin: 0px;
+    padding: 0px;
+    display: inline-block;
+    margin-top: 5px;
+}
+#navlink ul li{
+    float: left;
+    text-align: center;
+    margin: 10px;
+    padding: 5px;
+    cursor: pointer;
+    background-color: #ccc;
+    list-style: none;
+    border: 3px solid #353637;
+    border-radius: 50%;
+}
+#navlink ul li:hover{
+    background-color: #607a7f;
+}
+#navlink ul  .active{
+    background-color: #32a0c2;
+}
+#navlink ul li.active:hover{
+    background-color: #505152;
+}
+#descriptionContainer{
+    margin: 20px auto;
+    width: 80%;
+
+}
+#descriptionContainer .descriptipn{
+  padding: 20px;
+  background-color: #f9f9f9;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  
+}
+#descriptionContainer .descriptipn .title{
+    font-weight: bold;
+    margin: 5px 0px;
+    font-size: large;
+}
+#descriptionContainer .descriptipn .icon{
+    color: #32a0c2;
+     margin: 0px 5px;
+
+}
+#descriptionContainer .descriptipn .tech{
+    color: #666;
+    font-size: 0.9rem;
+}
+#descriptionContainer .descriptipn .desc{
+    margin-top: 5px;
+    font-size: 0.9rem;
+}
